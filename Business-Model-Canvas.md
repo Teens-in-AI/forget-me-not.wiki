@@ -1,0 +1,1 @@
+![Business Model Canvas](https://cloud.githubusercontent.com/assets/12219886/13729127/7fded33c-e925-11e5-8f21-148d59d08021.jpg)
