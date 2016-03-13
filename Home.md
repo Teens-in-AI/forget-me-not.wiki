@@ -4,3 +4,4 @@ Welcome to the forget-me-not wiki!
 
 [Wireframe for Enter Memo Process](https://github.com/AcornHack/forget-me-not/wiki/Wireframe-for-Enter-Memo-process)
 
+[Business Model Canvas](https://github.com/AcornHack/forget-me-not/wiki/Business-Model-Canvas)
