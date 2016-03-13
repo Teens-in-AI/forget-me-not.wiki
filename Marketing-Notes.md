@@ -1,0 +1,1 @@
+![Marketing Notes](https://cloud.githubusercontent.com/assets/12219886/13729131/ac26d958-e925-11e5-8e80-1b9c9fe7de22.jpg)
